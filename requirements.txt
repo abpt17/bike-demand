@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn==1.9.1
+streamlit>=1.50
+plotly
+joblib
+notebook
